@@ -1,0 +1,27 @@
+{
+  "id": "offline-word-app",
+  "name": "offline-word-app",
+  "displayName": "离线背单词",
+  "version": "1.0.0",
+  "description": "A local-first uni-app vocabulary learning app for CET4 and CET6.",
+  "scripts": {
+    "build:wordbooks": "python scripts/build_wordbooks.py",
+    "validate:data": "python scripts/validate_wordbooks.py"
+  },
+  "keywords": [
+    "uni-app",
+    "vue3",
+    "pinia",
+    "vocabulary",
+    "offline"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pinia": "^2.1.7"
+  },
+  "engines": {
+    "HBuilderX": "^3.1.0",
+    "uni-app": "^4.03"
+  }
+}

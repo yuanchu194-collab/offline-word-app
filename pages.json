@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "path": "pages/learn/index",
+      "style": {
+        "navigationBarTitleText": "学习"
+      }
+    },
+    {
+      "path": "pages/review/index",
+      "style": {
+        "navigationBarTitleText": "复习"
+      }
+    },
+    {
+      "path": "pages/books/index",
+      "style": {
+        "navigationBarTitleText": "词书"
+      }
+    },
+    {
+      "path": "pages/stats/index",
+      "style": {
+        "navigationBarTitleText": "统计"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/favorites/index",
+      "style": {
+        "navigationBarTitleText": "生词本"
+      }
+    },
+    {
+      "path": "pages/search/index",
+      "style": {
+        "navigationBarTitleText": "搜索单词"
+      }
+    },
+    {
+      "path": "pages/spell/index",
+      "style": {
+        "navigationBarTitleText": "拼写特训"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTitleText": "单词",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F6F8F7",
+    "backgroundColor": "#F6F8F7",
+    "backgroundColorTop": "#F8FBF9",
+    "backgroundColorBottom": "#F1F6F3",
+    "pageOrientation": "portrait"
+  },
+  "tabBar": {
+    "color": "#9AA49E",
+    "selectedColor": "#2F9E73",
+    "borderStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/learn/index",
+        "iconPath": "static/home.png",
+        "selectedIconPath": "static/home-active.png",
+        "text": "学习"
+      },
+      {
+        "pagePath": "pages/review/index",
+        "iconPath": "static/star.png",
+        "selectedIconPath": "static/star-active.png",
+        "text": "复习"
+      },
+      {
+        "pagePath": "pages/books/index",
+        "iconPath": "static/icons/list.png",
+        "selectedIconPath": "static/icons/list.png",
+        "text": "词书"
+      },
+      {
+        "pagePath": "pages/stats/index",
+        "iconPath": "static/icons/grid.png",
+        "selectedIconPath": "static/icons/grid.png",
+        "text": "统计"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "iconPath": "static/menu.png",
+        "selectedIconPath": "static/menu.png",
+        "text": "我的"
+      }
+    ]
+  }
+}
